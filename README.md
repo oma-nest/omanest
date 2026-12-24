@@ -1,5 +1,7 @@
 # OmaNest
 
+[Full OmaNest plan](PLAN.md) · Release 1 scope, architecture, rollout and acceptance tests.
+
 Self-hosted parental controls for Omarchy, for both shared family computers and personal laptops.
 
 **Status: design and feasibility testing.** There is no installer or working enforcement yet. Do not rely on OmaNest to protect a child session.
