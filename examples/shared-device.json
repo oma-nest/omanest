@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "deviceId": "test-desktop",
+  "revision": 1,
+  "profiles": [
+    {
+      "id": "child-a",
+      "layout": "guided",
+      "dailyMinutes": 60,
+      "allowedApps": [
+        "drawing",
+        "managed-browser"
+      ],
+      "allowedHosts": [
+        "school.example"
+      ]
+    },
+    {
+      "id": "child-b",
+      "layout": "standard",
+      "dailyMinutes": 90,
+      "allowedApps": [
+        "drawing",
+        "managed-browser",
+        "game"
+      ],
+      "allowedHosts": [
+        "school.example",
+        "games.example"
+      ]
+    }
+  ]
+}
