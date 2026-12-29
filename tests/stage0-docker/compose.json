@@ -1,0 +1,33 @@
+{
+  "services": {
+    "hub": {
+      "build": {"context": "${HUB_SOURCE:?supply an absolute local Hub checkout}"},
+      "read_only": true,
+      "cap_drop": ["ALL"],
+      "security_opt": ["no-new-privileges:true"],
+      "networks": ["test"],
+      "volumes": [{"type": "volume", "source": "hub-state", "target": "/data"}],
+      "pids_limit": 128,
+      "mem_limit": "512m",
+      "cpus": 2
+    },
+    "desktop": {
+      "build": {
+        "context": ".",
+        "dockerfile": "Desktop.Dockerfile",
+        "additional_contexts": {"client_source": "${CLIENT_SOURCE:?supply an absolute local client checkout}"}
+      },
+      "read_only": true,
+      "cap_drop": ["ALL"],
+      "cap_add": ["SETUID", "SETGID"],
+      "security_opt": ["no-new-privileges:true"],
+      "networks": ["test"],
+      "volumes": [{"type": "volume", "source": "desktop-state", "target": "/state"}],
+      "pids_limit": 128,
+      "mem_limit": "512m",
+      "cpus": 2
+    }
+  },
+  "networks": {"test": {"internal": true}},
+  "volumes": {"hub-state": {}, "desktop-state": {}}
+}
