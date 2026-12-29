@@ -1,8 +1,8 @@
 # Phase 0: two siblings on one computer
 
-**Not run yet.** Use a disposable Omarchy VM or spare machine with a recoverable snapshot. Keep a separate parent account and verify offline administrator access before enabling any restrictions.
+**UNRUN — no runtime feasibility established.** Follow the [synthetic disposable VM Stage-0 runbook](stage-0-vm-runbook.md), including its preflight, evidence records and stop/go gates. This work is documentation only; do not start a household trial. Keep a separate parent account and verify offline administrator access before enabling any restrictions.
 
-Use `examples/shared-device.json` as the target state. Map two test accounts to the listed profiles. Use a local test web server for the example domains. The app names are logical identifiers, not arbitrary commands.
+The [shared-device example](../examples/shared-device.json) is a **design-only fixture, not an installable policy**. Its profiles describe the target state; account mapping and enforcement are not implemented by the Rust preview. A future test candidate must map two authenticated test accounts to those profiles. Use a local test web server for the example domains. The app names are logical identifiers, not arbitrary commands.
 
 | Test | Expected result |
 | --- | --- |
