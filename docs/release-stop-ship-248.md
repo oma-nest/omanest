@@ -45,7 +45,7 @@ can be waived on either machine. Follow [#247 consent/stop rules](pilot-gate-pro
 
 Decision date: 2027-01-01. Decision: **NO-GO**, documentation review only.
 Runtime evidence: ABSENT for H01–H08, L01–L07 and S01–S11. Gate closure reviewer
-and future authorization: UNSET. Documents and local mechanical checks can pass
+and future authorization: UNSET. Source inspection and local mechanical checks can pass
 without changing this decision. #247 C1–C7 remain unresolved; M01–M15 remain
 UNRUN. No household use is authorized by this checklist or by a future synthetic
 rehearsal pass. MIT licensing and existing wire formats remain unchanged.

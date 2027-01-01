@@ -137,7 +137,7 @@ computer can be waived. Current decision: **NO-GO**.
 ## #248 local validation receipt
 
 Executed 2027-01-01 UTC with Python 3.15.3, from the clean project baseline above.
-Only README and the four #248 Markdown files changed. No commit, push or PR.
+Only README and the four #248 Markdown files changed. At the time of these checks, no commit, push or PR had occurred.
 Git ls-remote and fetch for the two main refs were the only network actions; no
 network configuration changed. No sibling test, service, Docker/VM run, privileged action, signing or
 release was attempted.
