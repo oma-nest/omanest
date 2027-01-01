@@ -26,6 +26,15 @@ One installation per computer. Each child has their own authenticated, non-admin
 
 Run the [Stage-0 Docker harness](tests/stage0-docker/README.md) first. It builds the Hub and client from explicit local checkouts and tests enrollment, policy scope, private account state, offline fixture recovery and reconnects in two isolated containers. The [shared-computer test plan](docs/shared-computer.md) remains the target behavior, not something container tests prove: GUI login isolation, per-user desktop enforcement and production recovery are still unimplemented or unverified. The [example policy](examples/shared-device.json) contains only fictional identifiers and reserved example domains; it is a design fixture, not an installable configuration.
 
+## Pilot review gate
+
+The [Fizzy #247 synthetic household protocol](docs/pilot-gate-protocol-247.md)
+and [acceptance matrix](docs/pilot-acceptance-matrix-247.md) are
+**HUMAN-REVIEW-ONLY — NO-GO; all runtime rows UNRUN**. They describe the evidence,
+consent, safety and recovery prerequisites for a future separately authorized
+synthetic rehearsal with a shared computer, laptop and parent phone. Preview or
+Docker success does not authorize a household pilot or prove enforcement.
+
 ## Privacy
 
 Keep family data on the home server and managed devices. Collect only the usage totals and operational events needed for controls. Do not collect keystrokes, screenshots or full browsing history. Never post real child data, device credentials or enrollment files in a bug report.
