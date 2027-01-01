@@ -37,7 +37,23 @@ Docker success does not authorize a household pilot or prove enforcement.
 
 ## Privacy
 
-Keep family data on the home server and managed devices. Collect only the usage totals and operational events needed for controls. Do not collect keystrokes, screenshots or full browsing history. Never post real child data, device credentials or enrollment files in a bug report.
+Release 1's privacy target is to keep family data on the home server and managed
+devices and collect only necessary totals, requests and device health. The preview
+does not collect live usage or implement the planned 30-day retention, export or
+deletion workflow. See the notice below for current storage details. Never collect
+keystrokes, screenshots or full browsing history, or post real child data, device
+credentials or enrollment files in a bug report.
+
+## Release 1 documentation review
+
+Fizzy #248 is **review-only · NO-GO**, with no supported release combination:
+
+- [Evidence and compatibility matrix](docs/release-evidence-matrix-248.md): pinned upstream source audit, historical receipts, unrun lifecycle paths and local checks.
+- [Parent guide and troubleshooting draft](docs/parent-guide-248.md): preview limits, future prerequisites, offline recovery and safe stop.
+- [Child-facing privacy notice draft](docs/child-privacy-notice-248.md): what the preview stores and what remains planned.
+- [Release stop-ship checklist](docs/release-stop-ship-248.md): blocking gates and cross-repository follow-on slices.
+
+These documents do not authorize installation, a pilot, signing or release.
 
 OmaNest is an independent project, not an official Omarchy component.
 
